@@ -1,0 +1,100 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #f6f3ee;
+  color: #2b2a26;
+}
+
+.app { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e0d9cd;
+}
+
+.app-header h1 {
+  font-size: 2.2rem;
+  margin: 0 0 4px;
+  letter-spacing: -0.02em;
+}
+
+.tagline { color: #6b665c; font-size: 0.9rem; margin: 0; }
+
+.feed { display: flex; flex-direction: column; gap: 16px; }
+
+.card {
+  background: #fffdf9;
+  border: 1px solid #e4ded1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(80, 70, 50, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-liked { border-color: #d4a03c; box-shadow: 0 2px 12px rgba(212, 160, 60, 0.25); }
+
+.card-image { width: 100%; max-height: 340px; object-fit: cover; display: block; }
+
+.card-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+
+.card-type {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #8a6d1f;
+  background: #f3e6c4;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.card-text { font-size: 1.08rem; line-height: 1.5; margin: 0; }
+
+.card-topics { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.topic-tag {
+  font-size: 0.75rem;
+  color: #5a6b7d;
+  background: #eef2f6;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.card-source { font-size: 0.8rem; color: #4a6b8a; text-decoration: none; }
+.card-source:hover { text-decoration: underline; }
+
+.like-btn {
+  border: none;
+  background: transparent;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #b8ae9c;
+  line-height: 1;
+  padding: 4px 6px;
+  border-radius: 8px;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+.like-btn:hover { transform: scale(1.2); color: #d4883c; }
+.like-btn-active { color: #d64545; }
+
+.empty { text-align: center; color: #8a8377; padding: 40px 0; }
+
+.app-footer { text-align: center; color: #9a948a; font-size: 0.8rem; margin-top: 32px; }
+
+@media (min-width: 640px) {
+  .card { flex-direction: row; }
+  .card-image { width: 220px; max-height: none; height: auto; object-fit: cover; align-self: stretch; }
+  .card-body { flex: 1; justify-content: center; }
+}

@@ -99,8 +99,13 @@ knowledge-scroller/
 ## Open questions (need user input)
 
 1. Hosting / deployment target? (local-only? GitHub Pages? Vercel?)
+    I have a hosting provider called SiteGround.  I will setup a site there and give ftp information later.  For now just run locally.
 2. Timezone + daily run time for the cron job (MDT by default)?
+    Run the cron job at 10:00 AM MDT
 3. LLM for tagging: local llama.cpp (per memory of ComfyUI setup) vs. API?
-4. Are we OK with sourcing images from Wikimedia Commons (attribution) — yes?
+    For tagging use model running here http://127.0.0.1:8080/  It is the same model running hermes
+4. Are we OK with sourcing images from Wikimedia Commons (attribution) — yes?  Yes
 5. Should items rotate out (feed size cap) or grow indefinitely?
+    The feed should just keep growing
 6. Wikipedia category/topic taxonomy — fixed list or free-form?
+    The topics can be anything
